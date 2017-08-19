@@ -7,3 +7,6 @@
 * Decision on Database (?) (Arrays, SQL Database, ...)
 * Decision on Save File Format (?) (XML, JSON)
 * Challenge: Create architecture that supports mutliple in-game languages
+
+Here is a rough drawing of how it could look like:
+![Image of the architecture](C:\Users\Manuel\Source\Repos\Proxima-B\UML Diagrams\Architecture_Components.PNG)
